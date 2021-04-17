@@ -1,3 +1,6 @@
+- 设置静态ip
+
+```
 vi /etc/resolv.conf 
 nameserver 8.8.8.8 
 nameserver 8.8.4.4
@@ -27,3 +30,9 @@ systemctl start docker
 systemctl enable docker
 yum install wget -y
 yum install vim -y 
+
+```
+
+```
+ ps  -ef | grep nginx
+```

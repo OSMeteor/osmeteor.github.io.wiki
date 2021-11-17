@@ -1,3 +1,50 @@
+###LDAPSearch  
+```
+ldapsearch -x -W -H ldap://172.16.90.10:389 -b "dc=kr,dc=com" -D "cn=meteor,dc=kr,dc=com" "(cn=meteor)"
+
+
+
+
+ldapsearch -H ldap://172.16.90.10 -x -b "ou=KR,dc=KR,dc=com" | grep dn
+
+
+ldapsearch -x -W Keyroads2019 -H ldap://172.16.90.10:389 -b "dc=kr,dc=local" -D "cn=meteor,dc=kr,dc=local" "(cn=meteor)"
+
+
+ldapsearch -x -H ldap://172.16.90.10:389 -b ou=kr,dc=kr,dc=local -D "cn=meteor,ou=kr,dc=kr,dc=local" -w Keyroads2019
+
+
+
+ldapsearch -x -H ldap://172.16.90.10:389 -b ou=kr,dc=kr,dc=local -D "cn=meteor,ou=kr,dc=kr,dc=local" -w Keyroads2019
+
+
+
+
+ldapsearch -x -H ldap://192.168.88.194:389 -b ou=ad1,dc=AD1,dc=com -D "cn=admin,ou=ad1,dc=ad1,dc=com" -w Meteor2020
+
+
+[{ "Name": "sctime","DefaultValue": [{"qText": "2019-04-02T16:00:00.000Z", "qIsNumeric": false, "qNumber": 0}] }, { "Name": "qToggleMode","DefaultValue": false, "Optional": true }, { "Name": "qSoftLock","DefaultValue": false, "Optional": true }]
+
+
+
+
+
+ SELECT `id` FROM `tb_core_user_login_log` WHERE (ctime >= ?) AND (ctime < ?) AND sid=? AND tid=? ORDER BY `ctime` DESC LIMIT 10[1588003200 1588089600 0 2]
+
+
+
+
+ SELECT count(*) FROM `tb_core_user_login_log` WHERE (ctime >= 1588003200) AND (ctime < 1588089600) AND sid=0 AND tid=2 ORDER BY `ctime` DESC LIMIT 10
+
+ POST https://api.powerbi.com/v1.0/myorg/reports/fa6a8ad4-b772-4156-aa4d-c5e540a6ca09/ExportTo
+Authorization: Bearer 
+Content-type: application/json
+
+
+
+
+```
+
 ```
 yum  -y install wget vim  
 install soft ether    

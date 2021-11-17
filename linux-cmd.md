@@ -1,4 +1,51 @@
-###LDAPSearch  
+```
+ curl -x 108.160.139.78:18888 httpbin.org/get
+
+tinyproxy
+
+ firewall-cmd --zone=public --add-port=18888/tcp --permanent 
+
+
+  iptables -I INPUT -p tcp --dport 18888 -j ACCEPT
+
+
+  systemctl restart tinyproxy
+
+
+/usr/local/bin/tinyproxy -d -c /etc/tinyproxy/tinyproxy.conf
+  j9NYEkawUAY
+
+  /usr/local/bin/tinyproxy -c /etc/tinyproxy/tinyproxy.conf
+
+
+
+   No subnet declaration for eth0 (108.160.139.78).
+
+ inet 108.160.139.78  netmask 255.255.254.0  broadcast 108.160.139.255
+option broadcast-address 10.5.5.31;
+
+
+        inet 108.160.139.78  netmask 255.255.254.0  broadcast 108.160.139.255
+        inet6 fe80::5400:2ff:fed5:627f  prefixlen 64  scopeid 0x20<link>
+        ether 56:00:02:d5:62:7f  txqueuelen 1000  (Ethernet)
+        RX packets 75830  bytes 111616372 (106.4 MiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 79555  bytes 27187516 (25.9 MiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+
+        108.160.139.78/2
+
+        ip addr add命令添加虚拟IP：
+
+        ip addr add 10.0.0.202/24 dev eth0 
+
+
+         10.10.10.0
+```
+
+
+### LDAPSearch  
 ```
 ldapsearch -x -W -H ldap://172.16.90.10:389 -b "dc=kr,dc=com" -D "cn=meteor,dc=kr,dc=com" "(cn=meteor)"
 
